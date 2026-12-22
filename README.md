@@ -53,3 +53,19 @@ My long-term goal is to become an Azure Solutions Architect.
 - Cloud Administration
 - Cloud Security
 - Identity and Access Management
+
+
+## Certifications
+
+| Certification | Issuing Organization | Date Issued |
+|---|---|---|
+| CompTIA Tech+ | CompTIA | January 2026 |
+| IC3 Digital Literacy Certification - GS6 Level 3 | Pearson | October 2026 |
+
+## Certification Roadmap
+
+- [x] CompTIA Tech+
+- [x] IC3 Digital Literacy Certification - GS6 Level 3
+- [ ] Microsoft Certified: Azure Fundamentals (AZ-900)
+- [ ] Microsoft Certified: Azure Administrator Associate (AZ-104)
+- [ ] Microsoft Certified: Azure Solutions Architect Expert
