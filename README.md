@@ -10,7 +10,7 @@ Cloud Computing | Cloud Infrastructure | Mobile & Web Applications
 
 I am a Bachelor of Science in Information Technology student at National University Clark, specializing in Mobile and Web Applications.
 
-My interests focus on Microsoft Azure, cloud infrastructure and cloud engineering, 
+My interests focuses on Microsoft Azure, cloud infrastructure, and cloud engineering.
 
 My long-term goal is to become an Azure Solutions Architect.
 
