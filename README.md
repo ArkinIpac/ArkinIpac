@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Rhobe Arkin Ipac
 
-<!--
-**ArkinIpac/ArkinIpac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Azure Solutions Architect
 
-Here are some ideas to get you started:
+Cloud Computing | Cloud Infrastructure | Mobile & Web Applications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+I am a Bachelor of Science in Information Technology student at National University Clark, specializing in Mobile and Web Applications.
+
+My interests focus on Microsoft Azure, cloud infrastructure and cloud engineering, 
+
+My long-term goal is to become an Azure Solutions Architect.
+
+---
+
+## Education
+
+- **University:** National University Clark
+- **Degree:** Bachelor of Science in Information Technology
+- **Specialization:** Mobile and Web Applications
+- **Location:** Pampanga, Philippines
+
+---
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/rhobe-arkin-ipac-40a9883aa/)
