@@ -101,3 +101,33 @@ equipment management efficiency.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 [View Repository](https://github.com/ArkinIpac/Gym-Maintenance-Usage-Tracker)
+
+
+
+## Career Roadmap
+
+My career goal is to specialize in Microsoft Azure,
+cloud infrastructure, and cloud architecture.
+
+```mermaid
+flowchart TD
+    A[BSIT Student] --> B[Azure Cloud Engineer Intern]
+    B --> C[Junior Cloud Engineer]
+    C --> D[Azure Cloud Engineer]
+    D --> E[Senior Cloud Engineer]
+    E --> F[Azure Solutions Architect]
+
+    style A fill:#0078D4,color:#fff
+    style F fill:#0078D4,color:#fff
+```
+
+### Areas of Interest
+
+- Cloud Infrastructure and Administration
+- Cloud Networking
+- Cloud Security
+- Identity and Access Management
+- Cloud Monitoring and Management
+- Cloud Governance and Cost Optimization
+- High Availability and Disaster Recovery
+- Cloud Solutions Architecture
