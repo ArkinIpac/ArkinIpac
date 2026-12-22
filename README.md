@@ -77,13 +77,17 @@ Currently preparing for the Microsoft Azure Fundamentals (AZ-900) certification.
 
 ## Certifications
 
-![CompTIA Tech+](https://img.shields.io/badge/CompTIA-Tech%2B-C8202F?style=for-the-badge)
-![IC3 GS6 Level 3](https://img.shields.io/badge/IC3-GS6_Level_3-005A9C?style=for-the-badge)
+[![CompTIA Tech+](https://img.shields.io/badge/CompTIA-Tech%2B-C8202F?style=for-the-badge)](https://cp.certmetrics.com/CompTIA/en/public/verify/credential/4b1f19b034174c259d9ccc8eeddc7f81)
+[![IC3 GS6 Level 3](https://img.shields.io/badge/IC3-GS6_Level_3-005A9C?style=for-the-badge)](https://www.certiport.com/portal/pages/credentialverification.aspx)
 
-| Certification | Issuing Organization | Date Issued |
-|---|---|---|
-| CompTIA Tech+ | CompTIA | January 2026 |
-| IC3 Digital Literacy Certification - GS6 Level 3 | Pearson | October 2026 |
+| Certification | Issuing Organization | Date Issued | Credential Verification |
+|---|---|---|---|
+| CompTIA Tech+ | CompTIA | January 28, 2026 | [Verify Credential](https://cp.certmetrics.com/CompTIA/en/public/verify/credential/4b1f19b034174c259d9ccc8eeddc7f81) |
+| IC3 Digital Literacy Certification - GS6 Level 3 | Certiport (Pearson VUE) | October 10, 2026 | [Verify Credential](https://www.certiport.com/portal/pages/credentialverification.aspx) |
+
+**IC3 Credential Verification Code:** `wBdAX-2FL5`
+
+Enter the credential verification code on the Certiport verification website to authenticate the certification.
 
 ### Certification Roadmap
 
