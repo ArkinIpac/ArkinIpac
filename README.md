@@ -1,17 +1,29 @@
-# Hi, I'm Rhobe Arkin Ipac
+<div align="center">
 
-### Aspiring Azure Solutions Architect
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0078D4&height=180&section=header&text=Rhobe%20Arkin%20Ipac&fontSize=38&fontColor=ffffff&fontAlignY=38" width="100%"/>
 
-Cloud Computing | Cloud Infrastructure | Mobile & Web Applications
+# Aspiring Azure Solutions Architect
+
+**Cloud Computing | Cloud Infrastructure | Mobile & Web Applications**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rhobe-arkin-ipac-40a9883aa/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArkinIpac)
+
+</div>
+
+---
 
 ## About Me
 
 I am a Bachelor of Science in Information Technology student at National University Clark, specializing in Mobile and Web Applications.
 
-My interests focuses on Microsoft Azure, cloud infrastructure, and cloud engineering.
+My interests focus on Microsoft Azure, cloud computing, cloud infrastructure, cloud networking, security, and cloud administration.
 
-My long-term goal is to become an Azure Solutions Architect.
+I aim to combine my background in application development with cloud technologies to build secure, scalable, reliable, and cost-efficient cloud solutions.
 
+My long-term goal is to become an Azure Solutions Architect through continuous learning, hands-on projects, professional certifications, and industry experience.
+
+---
 
 ## Education
 
@@ -20,70 +32,79 @@ My long-term goal is to become an Azure Solutions Architect.
 - **Specialization:** Mobile and Web Applications
 - **Location:** Pampanga, Philippines
 
-
-## Connect With Me
-
-[LinkedIn](https://www.linkedin.com/in/rhobe-arkin-ipac-40a9883aa/)
+---
 
 ## Technical Skills
 
 ### Programming Languages
-- Java
-- Python
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### Web Development (Foundational Learning)
-- HTML
-- CSS
-- JavaScript
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Database Management
-- MySQL
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Development Tools
-- Git
-- GitHub
-- Visual Studio Code
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logoColor=white)
+
+---
 
 ## Currently Learning
 
-### Microsoft Azure and Cloud Computing
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logoColor=white)
+
 - Cloud Computing Fundamentals
 - Azure Cloud Infrastructure
 - Cloud Networking
 - Cloud Administration
 - Cloud Security
 - Identity and Access Management
+- Azure Resource Management
 
+Currently preparing for the Microsoft Azure Fundamentals (AZ-900) certification.
+
+---
 
 ## Certifications
+
+![CompTIA Tech+](https://img.shields.io/badge/CompTIA-Tech%2B-C8202F?style=for-the-badge)
+![IC3 GS6 Level 3](https://img.shields.io/badge/IC3-GS6_Level_3-005A9C?style=for-the-badge)
 
 | Certification | Issuing Organization | Date Issued |
 |---|---|---|
 | CompTIA Tech+ | CompTIA | January 2026 |
 | IC3 Digital Literacy Certification - GS6 Level 3 | Pearson | October 2026 |
 
-## Certification Roadmap
+### Certification Roadmap
 
 - [x] CompTIA Tech+
 - [x] IC3 Digital Literacy Certification - GS6 Level 3
 - [ ] Microsoft Certified: Azure Fundamentals (AZ-900)
 - [ ] Microsoft Certified: Azure Administrator Associate (AZ-104)
+- [ ] Designing Microsoft Azure Infrastructure Solutions (AZ-305)
 - [ ] Microsoft Certified: Azure Solutions Architect Expert
 
+---
 
 ## Featured Projects
 
 ### Lime Gym - Gym Equipment Maintenance Prioritization System
 
-A full-stack academic group project developed for our
-Data Structures and Algorithms course at National
-University Clark.
+A full-stack academic group project developed for our Data Structures and Algorithms course at National University Clark.
 
-The system is designed to manage gym equipment usage,
-prioritize maintenance operations, and improve
-equipment management efficiency.
+The system is designed to manage gym equipment usage, prioritize maintenance operations, and improve equipment management efficiency.
 
-**Key Features:**
+#### Key Features
 
 - Equipment management and usage tracking
 - Priority-based maintenance scheduling
@@ -92,7 +113,7 @@ equipment management efficiency.
 - Role-based access control
 - Performance benchmarking
 
-**Technology Stack:**
+#### Technology Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -100,14 +121,13 @@ equipment management efficiency.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-[View Repository](https://github.com/ArkinIpac/Gym-Maintenance-Usage-Tracker)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArkinIpac/Gym-Maintenance-Usage-Tracker)
 
-
+---
 
 ## Career Roadmap
 
-My career goal is to specialize in Microsoft Azure,
-cloud infrastructure, and cloud architecture.
+My career goal is to specialize in Microsoft Azure, cloud infrastructure, cloud engineering, and cloud architecture.
 
 ```mermaid
 flowchart TD
@@ -124,6 +144,7 @@ flowchart TD
 ### Areas of Interest
 
 - Cloud Infrastructure and Administration
+- Cloud Computing and Virtualization
 - Cloud Networking
 - Cloud Security
 - Identity and Access Management
@@ -131,3 +152,25 @@ flowchart TD
 - Cloud Governance and Cost Optimization
 - High Availability and Disaster Recovery
 - Cloud Solutions Architecture
+
+---
+
+## Connect With Me
+
+I am interested in connecting with cloud professionals, technology enthusiasts, and organizations specializing in Microsoft Azure and cloud infrastructure.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rhobe_Arkin_Ipac-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rhobe-arkin-ipac-40a9883aa/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-ArkinIpac-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArkinIpac)
+
+---
+
+<div align="center">
+
+**Building a future in cloud engineering, one project at a time.**
+
+*Continuous Learning | Practical Experience | Professional Growth*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0078D4&height=100&section=footer" width="100%"/>
+
+</div>
